@@ -1,5 +1,8 @@
 <p align="center">
-  <img width="118" src="https://raw.githubusercontent.com/Moonweave-Systems/.github/main/profile/assets/moonweave-systems-avatar-512.png" alt="Moonweave Systems">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Moonweave-Systems/.github/main/profile/assets/moonweave-wordmark-white.svg">
+    <img width="420" src="https://raw.githubusercontent.com/Moonweave-Systems/.github/main/profile/assets/moonweave-wordmark-black.svg" alt="Moonweave">
+  </picture>
 </p>
 
 <h1 align="center">Moonweave Systems</h1>
