@@ -1,38 +1,62 @@
-# Moonweave Systems
+<p align="center">
+  <img width="118" src="https://raw.githubusercontent.com/Moonweave-Systems/.github/main/profile/assets/moonweave-systems-avatar-512.png" alt="Moonweave Systems">
+</p>
 
-<img align="right" width="112" src="https://raw.githubusercontent.com/Moonweave-Systems/.github/main/profile/assets/moonweave-systems-avatar-512.png" alt="Moonweave Systems mark">
+<h1 align="center">Moonweave Systems</h1>
 
-AI-assisted developer systems for safer agent workflows, sharper decisions, and more observable automation.
+<p align="center">
+  <strong>Developer systems for intelligent workflows.</strong><br>
+  Small, composable tools for planning, execution, review, and recovery.
+</p>
 
-![Agent workflows](https://img.shields.io/badge/agent_workflows-1f6feb?style=flat-square)
-![Developer tools](https://img.shields.io/badge/developer_tools-238636?style=flat-square)
-![Verification gates](https://img.shields.io/badge/verification_gates-6f42c1?style=flat-square)
+<p align="center">
+  <a href="https://github.com/moonweave">Moonweave</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Moonweave-Research">Research</a>
+</p>
 
-## Start Here
+---
 
-| Project | Use it when you need |
-| --- | --- |
-| [decision-kernel](https://github.com/Moonweave-Systems/decision-kernel) | A small set of agent skills for evidence-gated decisions, drift checks, and useful-done reviews. |
-| [harness-check](https://github.com/Moonweave-Systems/harness-check) | A quick audit of Claude Code hooks, plugins, MCP processes, and local agent setup. |
-| [decide-skill](https://github.com/Moonweave-Systems/decide-skill) | A focused decision loop for reversible implementation choices. |
+### Start here
 
-## Public Tools
+| Project | Role | Status |
+|---|---|:---:|
+| **[ORRO](https://github.com/Moonweave-Systems/ORRO)** | The user-facing product and distribution layer. | Preview |
+| **[witnessd](https://github.com/Moonweave-Systems/witnessd)** | Executes workflows and produces observable run evidence. | Active |
+| **[Depone](https://github.com/Moonweave-Systems/Depone)** | Independently verifies evidence and outcomes. | Alpha |
+| **[Decision Kernel](https://github.com/Moonweave-Systems/decision-kernel)** | Practical protocols for decisions, experiments, drift, and done-ness. | Active |
 
-| Area | Projects |
-| --- | --- |
-| Decision quality | [decision-kernel](https://github.com/Moonweave-Systems/decision-kernel), [decide-skill](https://github.com/Moonweave-Systems/decide-skill) |
-| Session health | [compass-skill](https://github.com/Moonweave-Systems/compass-skill), [harness-check](https://github.com/Moonweave-Systems/harness-check) |
-| Build direction | [anneal-skill](https://github.com/Moonweave-Systems/anneal-skill) |
+### Utilities
 
-## What Belongs Here
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Moonweave-Systems/harness-check">Harness Check</a></h3>
+      Inspect a local agent setup without turning the audit into another platform.
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Moonweave-Systems/workflow-router-skill">Workflow Router</a></h3>
+      Route broad requests into bounded workflows with clear completion gates.
+    </td>
+  </tr>
+</table>
 
-- Agentic coding workflows
-- Claude Code and Codex skill surfaces
-- Verification gates, drift audits, and environment checks
-- Private harnesses and agent operations workspaces
+### How the pieces fit
 
-Research-facing tools live in [Moonweave Research](https://github.com/Moonweave-Research). Personal utilities stay under [moonweave](https://github.com/moonweave).
+```text
+Decision Kernel  →  ORRO  →  witnessd  →  Depone
+   judgment         product    execution    verification
+```
 
-## Design Bias
+Each layer has a narrow job. The product stays approachable while execution and verification remain separate.
 
-Build small tools that make agent behavior inspectable. Prefer explicit evidence, narrow interfaces, and workflows that surface failure early.
+<details>
+<summary><strong>한국어 소개</strong></summary>
+
+Moonweave Systems는 에이전트가 더 안정적으로 판단하고, 실행하고, 검토받을 수 있도록 돕는 개발자 도구 모음입니다. 거대한 단일 플랫폼보다 역할이 분명한 작은 구성 요소를 지향합니다.
+
+</details>
+
+<p align="center">
+  <sub>Built by <a href="https://github.com/moonweave">Moonweave</a>.</sub>
+</p>
